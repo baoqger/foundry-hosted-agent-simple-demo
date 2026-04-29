@@ -16,8 +16,6 @@ services:
                 resources:
                     cpu: "0.25"
                     memory: 0.5Gi
-                scale:
-                    maxReplicas: 1
             deployments:
                 - model:
                     format: OpenAI
